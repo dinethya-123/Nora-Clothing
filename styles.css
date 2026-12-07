@@ -1,0 +1,331 @@
+
+/* =================================
+   NORA CLOTHING - PREMIUM DESIGN
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --black: #171717;
+    --cream: #f8f5ef;
+    --gold: #c5a47e;
+    --white: #ffffff;
+    --gray: #777777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(23,23,23,0.97);
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: var(--gold);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO BANNER */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800');
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 75px);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    animation: fadeUp 1s ease;
+}
+
+.hero p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    animation: fadeUp 1.3s ease;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+    padding: 15px 38px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border: 1px solid var(--gold);
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 50px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+}
+
+.product {
+    background: white;
+    padding-bottom: 25px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.product img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.product:hover img {
+    transform: scale(1.06);
+}
+
+.product h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+.price {
+    color: #a17b51;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.product a {
+    display: inline-block;
+    background: var(--black);
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.product a:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #eae1d5;
+    padding: 100px 12%;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #555;
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background: var(--cream);
+    padding: 90px 20px;
+}
+
+.contact p {
+    color: #666;
+    margin: 15px;
+    font-size: 15px;
+}
+
+.contact .btn {
+    margin-top: 20px;
+    color: var(--black);
+}
+
+.contact .btn:hover {
+    color: var(--black);
+    background: transparent;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--black);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer p:first-child {
+    color: var(--gold);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 10px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product img {
+        height: 210px;
+    }
+
+    .product h3 {
+        font-size: 17px;
+    }
+
+    .product a {
+        padding: 10px 15px;
+        font-size: 10px;
+    }
+
+    .about {
+        padding: 70px 8%;
+    }
+}
+
+@media (max-width: 380px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
