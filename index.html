@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nora Clothing | Fashion Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8f5;
+    color: #222;
+}
+
+header {
+    background: #171717;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #c5a47e;
+    color: #171717;
+    padding: 13px 28px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    padding-bottom: 20px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 15px 0 8px;
+}
+
+.price {
+    color: #a17b51;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product a {
+    display: inline-block;
+    background: #171717;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+}
+
+.about {
+    background: #eee8df;
+    line-height: 1.8;
+}
+
+.contact {
+    background: #faf8f5;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NORA.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>STYLE THAT DEFINES YOU</h1>
+    <p>Discover your style. Wear your confidence.</p>
+    <a href="#shop" class="btn">SHOP NOW</a>
+</div>
+
+<!-- SHOP -->
+<section id="shop">
+    <h2 class="section-title">OUR COLLECTION</h2>
+    <p class="subtitle">Explore the latest styles from Nora Clothing.</p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Women's fashion">
+            <h3>Women's Collection</h3>
+            <p class="price">Discover Our Styles</p>
+            <a href="#contact">Order Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Fashion outfit">
+            <h3>Casual Wear</h3>
+            <p class="price">Discover Our Styles</p>
+            <a href="#contact">Order Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600" alt="Men's fashion">
+            <h3>Men's Collection</h3>
+            <p class="price">Discover Our Styles</p>
+            <a href="#contact">Order Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Fashion collection">
+            <h3>New Arrivals</h3>
+            <p class="price">Discover Our Styles</p>
+            <a href="#contact">Order Now</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT NORA CLOTHING</h2>
+    <p>
+        Welcome to Nora Clothing!
+
+        We believe fashion is more than just clothing.
+        It's a way to express your personality and confidence.
+
+        Discover stylish outfits and find your perfect look
+        with Nora Clothing.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT US</h2>
+    <p>Have questions or want to place an order?</p>
+
+    <!-- Replace with your WhatsApp number -->
+    <p>WhatsApp: +94XXXXXXXXX</p>
+
+    <a class="btn"
+       href="https://wa.me/94XXXXXXXXX"
+       target="_blank">
+       CHAT ON WHATSAPP
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Nora Clothing. All Rights Reserved.</p>
+    <p>Fashion • Style • Confidence</p>
+</footer>
+
+</body>
+</html>
